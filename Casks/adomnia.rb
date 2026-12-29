@@ -1,6 +1,6 @@
 cask "adomnia" do
-  version "1.0.40"
-  sha256 "91e9c6290145278c60d066ea4ec1ad1749629b689a3b291aa0a900f93c66cfcd"
+  version "1.0.41"
+  sha256 "7862bd3d306f4333fbd2423b18812d6bb3e95d7494da471205e71546c6a882f9"
 
   url "https://github.com/Andrea-Cavallo/adOmnia/releases/download/v#{version}/adomnia-#{version}-macos-universal.dmg"
   name "adOmnia"
